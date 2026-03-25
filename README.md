@@ -1,6 +1,6 @@
 # Expense Tracker CLI
 
-A simple C# command-line application to track expenses, list them, and view spending summaries.
+A simple C# command-line application built as an implementation of the [Expense Tracker project from roadmap.sh](https://roadmap.sh/projects/expense-tracker).
 
 ## Requirements
 
